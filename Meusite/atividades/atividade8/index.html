@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="formulario.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap');
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <img src="https://img.freepik.com/vector-gratis/diseno-plano-ilustracion-tonos-tierra-suave_23-2151108147.jpg"
+            alt="Capa">
+        <h1>Consuarte</h1>
+        <h3>artes, tatuagens e perfuraçoes corporais</h3>
+    </header>
+
+    <div class="container">
+        <p class="bemvindo">
+            Olá! Fico muito feliz em saber que fui escolhida como a profissional para deixar você ainda mais bonito(a).
+            É uma honra poder cuidar da sua autoestima com carinho, atenção e arte. Bem-vind@ à Consuarte!
+        </p>
+
+        <form action="#" method="post">
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+
+            <label for="cpf">CPF/ numero de sua identidade:</label>
+            <input type="num" id="numero" name="numero" placeholder="XXX.XXX.XXX-XX">
+
+            <label for="email">E‑mail:</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@aqui.com">
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx‑xxxx">
+
+            <label for="procedimento">Procedimento desejado:</label>
+            <select id="procedimento" name="procedimento">
+                <option value="">Selecione...</option>
+                <option value="tatuagem">Tatuagem</option>
+                <option value="piercing">Piercing</option>
+                <option value="ambos">tatuagem e piercing</option>
+                <option value="Muralismo">Arte em parede</option>
+                <option value="tela">tquadrinhos/telas</option>
+            </select>
+
+            <label for="descricao">Descreva seu desejo (local, desenho, estilo):</label>
+            <textarea id="descricao" name="descricao" rows="4"
+                placeholder="Conte um pouco do que você imagina">
+             </textarea>
+
+            <label for="data">Data preferida:</label>
+            <input type="date" id="data" name="data">
+
+            <label for="localização">Qual cidade gostaria de ser atendido:</label>
+            <select id="localização" name="localização">
+                <option value="">Selecione...</option>
+                <option value="Palmas">Palmas</option>
+                <option value="Dianópolis">Dianópolis</option>
+            </select>
+
+            <button type="submit">Enviar solicitação</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
