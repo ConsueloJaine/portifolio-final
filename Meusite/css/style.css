@@ -1,0 +1,94 @@
+/* Layout geral */
+body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #ffeed5;
+    color: #9c6c35;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Barra lateral */
+.sidebar {
+    background-color: #6b3a02;
+    color: rgb(255, 255, 255);
+    width: 350px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto-perfil img {
+    width: 300px;
+    height: 395px;
+    border-radius: 50%;
+    border: 2px solid rgb(231, 162, 33);
+}
+
+.info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.info h3 {
+    margin-bottom: 60px;
+}
+
+/* Conteúdo */
+.conteudo {
+    flex: 1;
+    padding: 20px;
+    background-size: cover;
+    background-blend-mode: lighten;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #6b3a02;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Tabela */
+.atividades {
+    margin-top: 30px;
+    background-color: rgba(238, 192, 124, 0.95);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.atividades table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.atividades th, .atividades td {
+    padding: 12px;
+    border: 1px solid #c27613;
+    text-align: center;
+}
+
+.atividades th {
+    background-color: #965706;
+    color: white;
+}
+
+.atividades a {
+    color: #c26106;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.atividades a:hover {
+    text-decoration: underline;
+}
